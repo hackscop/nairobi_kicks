@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Nairobi Kicks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Nairobi Kicks 👟</div>
+        <ul class="nav-links">
+            <li><a href="index.html">About</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <div class="nav-extras">
+            <span id="cart-count">Cart: 0</span>
+            <button id="theme-toggle">🌙 Mode</button>
+        </div>
+    </nav>
+
+    <main>
+        <div class="contact-container">
+            <h1>Contact Us</h1>
+            <p>Have a question about a size? Send us a message.</p>
+            
+            <form id="contactForm" onsubmit="return validateForm(event)">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Your Name">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="text" id="email" name="email" placeholder="example@email.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" placeholder="How can we help?"></textarea>
+                </div>
+
+                <button type="submit" class="cta-button">Send Message</button>
+                <p id="error-msg" style="color: red; margin-top: 10px;"></p>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Nairobi Kicks. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

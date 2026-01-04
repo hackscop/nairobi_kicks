@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Nairobi Kicks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Nairobi Kicks 👟</div>
+        <ul class="nav-links">
+            <li><a href="index.html">About</a></li>
+            <li><a href="products.html" class="active">Products</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-extras">
+            <span id="cart-count">Cart: 0</span>
+            <button id="theme-toggle">🌙 Mode</button>
+        </div>
+    </nav>
+
+    <main>
+        <h1>Our Collection</h1>
+        
+        <div class="product-grid">
+            
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x200/ff7f50/ffffff?text=Urban+Runner" alt="Urban Runner Shoe">
+                <h3>Urban Runner</h3>
+                <p>Perfect for morning jogs.</p>
+                <p class="price">KES 3,500</p>
+                <button class="add-btn" onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x200/4682b4/ffffff?text=Sky+High+Tops" alt="Sky High Shoe">
+                <h3>Sky High Tops</h3>
+                <p>Classic style for the streets.</p>
+                <p class="price">KES 4,200</p>
+                <button class="add-btn" onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x200/32cd32/ffffff?text=Forest+Trekkers" alt="Trekking Shoe">
+                <h3>Forest Trekkers</h3>
+                <p>Durable soles for hiking.</p>
+                <p class="price">KES 5,000</p>
+                <button class="add-btn" onclick="addToCart()">Add to Cart</button>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Nairobi Kicks. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
